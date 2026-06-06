@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <title>rock paper scissors</title>
+  <style>
+   body{
+      background-color: black;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+   }
+   .choice1 , .choice2 , .choice3{
+      background-color: transparent;
+      border: solid;
+      height: 120px;
+      width: 120px;
+      border-radius: 50%;
+      border-color: white;
+      margin: 7px;
+   }
+   .choice-image{
+      height: 50px;
+      width: 50px;
+   }
+   .result{
+      font-size: 25px;
+      font-weight: bold;
+   }
+  </style>
+</html>
+<body>
+  <p style="font-weight: bold; font-size: 30px;">Rock Paper Scissors</p>
+  <button  class="choice1"><img class="choice-image" src="rock-emoji.png"></button>
+
+
+  <button class="choice2"><img class="choice-image" src="paper-emoji.png"></button>
+
+  <button class="choice3"><img class="choice-image" src="scissors-emoji.png"></button>
+
+  <p class="js-result result"></p>
+  <p class="js-move move"></p>
+  <p class="js-score score"></p>
+  
+
+   <button onclick="
+      score.wins=0;
+      score.losses=0;
+      score.ties=0;
+      localStorage.removeItem('score');
+      updateScore ();
+
+   "style="padding: 10px;font-size:18px;">Reset Score</button>
+   
+
+  <script src="06-rock-paper-scissors.js">
+   
+  </script>
+</body>
